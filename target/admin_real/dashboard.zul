@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?page title="Admin Dashboard"?>
+<zk xmlns:n="native">
+
+    <?link rel="stylesheet" type="text/css" href="css/style.css"?>
+
+    <div apply="com.demo.Controller.DashboardController">
+
+        <div sclass="dash-page-wrapper">
+
+            <!-- ══ SHARED HEADER ══════════════════════════════ -->
+            <div sclass="header">
+
+                <!-- Left: Brand -->
+                <div sclass="header-brand">🏦 Banking Admin</div>
+
+                <!-- Center: Nav Links -->
+                <div sclass="header-nav">
+                    <button id="btnNavDashboard"
+                            label="Dashboard"
+                            sclass="nav-link nav-active"/>
+                    <button id="btnNavCreate"
+                            label="Create Account"
+                            sclass="nav-link"/>
+                    <button id="btnNavVerify"
+                            label="Verify Accounts"
+                            sclass="nav-link"/>
+                    <button id="btnNavView"
+                            label="Account List"
+                            sclass="nav-link"/>
+                </div>
+
+                <!-- Right: Welcome + Logout -->
+                <div sclass="header-right">
+                    <div sclass="user-avatar">👤</div>
+                    <div sclass="header-user-info">
+                       
+                        <label id="lblUserName"
+                               sclass="header-username"
+                               value="Admin User"/>
+                    </div>
+                    <button id="btnLogout"
+                            label="Logout"
+                            iconSclass="z-icon-sign-out"
+                            sclass="btn-logout"/>
+                </div>
+            </div>
+            <!-- ══ END HEADER ══════════════════════════════════ -->
+
+            <!-- Body -->
+            <div sclass="body-wrapper">
+
+                <div sclass="welcome-title">Welcome to Banking Admin Portal</div>
+                <div sclass="welcome-sub">Select an option below to get started</div>
+
+                <div sclass="cards-grid">
+
+                    <div sclass="menu-card">
+                        <div sclass="icon-box icon-green">👤</div>
+                        <button id="btnCreateAccount"
+                                label="Create New Account"
+                                style="background:none;border:none;cursor:pointer;
+                                       padding:0;font-size:16px;font-weight:bold;
+                                       color:#1a1a1a;"/>
+                        <div sclass="card-desc">Add a new customer account</div>
+                    </div>
+
+                    <div sclass="menu-card">
+                        <div sclass="icon-box icon-blue">✔</div>
+                        <button id="btnVerifyAccount"
+                                label="Verify Accounts"
+                                style="background:none;border:none;cursor:pointer;
+                                       padding:0;font-size:16px;font-weight:bold;
+                                       color:#1a1a1a;"/>
+                        <div sclass="card-desc">Approve or decline pending accounts</div>
+                    </div>
+
+                    <div sclass="menu-card">
+                        <div sclass="icon-box icon-purple">☰</div>
+                        <button id="btnViewAccounts"
+                                label="View Account List"
+                                style="background:none;border:none;cursor:pointer;
+                                       padding:0;font-size:16px;font-weight:bold;
+                                       color:#1a1a1a;"/>
+                        <div sclass="card-desc">View all approved and declined accounts</div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</zk>

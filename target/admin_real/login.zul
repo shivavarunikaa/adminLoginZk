@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?page title="Admin Login"?>
+<zk xmlns:n="native">
+
+   <?link rel="stylesheet" type="text/css" href="css/style.css"?>
+
+    <div apply="com.demo.Controller.LoginController">
+
+        <div sclass="login-page-wrapper">
+            <div sclass="login-card">
+
+                <!-- Icon -->
+                <div sclass="icon-circle">➜</div>
+
+                <!-- Title -->
+                <div sclass="login-title">Admin Login</div>
+                <div sclass="login-sub">
+                    Enter your credentials to access the dashboard
+                </div>
+
+                <!-- Error Label -->
+                <label id="errorLabel"
+                       sclass="error-msg"
+                       value=""
+                       visible="false"/>
+
+                <!-- Username -->
+                <div sclass="field-wrapper">
+                    <n:label class="field-label">Username</n:label>
+                    <textbox id="txtUsername"
+                             sclass="field-input"
+                             placeholder=""
+                             width="100%"/>
+                </div>
+
+                <!-- Password -->
+                <div sclass="field-wrapper">
+                    <n:label class="field-label">Password</n:label>
+                    <textbox id="txtPassword"
+                             sclass="field-input"
+                             type="password"
+                             placeholder=""
+                             width="100%"/>
+                </div>
+
+                <!-- Login Button -->
+                <button id="btnLogin"
+                        label="Login"
+                        sclass="btn-login"
+                        width="100%"/>
+
+                <!-- Demo Credentials -->
+                <div sclass="demo-box">
+                    <label value="Demo credentials:" style="display:block;"/>
+                    <label value="Username: varun"   style="display:block;"/>
+                    <label value="Password: varun123" style="display:block;"/>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</zk>

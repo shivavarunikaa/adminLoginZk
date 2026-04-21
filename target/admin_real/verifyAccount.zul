@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?page title="Verify Accounts"?>
+<zk>
+
+    <?link rel="stylesheet" type="text/css" href="css/style.css"?>
+
+    <div apply="com.demo.Controller.VerifyAccountController">
+
+        <!-- ══ SHARED HEADER ══════════════════════════════ -->
+        <div sclass="header">
+
+            <div sclass="header-brand">🏦 Banking Admin</div>
+
+            <div sclass="header-nav">
+                <button id="btnNavDashboard"
+                        label="Dashboard"
+                        sclass="nav-link"/>
+                <button id="btnNavCreate"
+                        label="Create Account"
+                        sclass="nav-link"/>
+                <button id="btnNavVerify"
+                        label="Verify Accounts"
+                        sclass="nav-link nav-active"/>
+                <button id="btnNavView"
+                        label="Account List"
+                        sclass="nav-link"/>
+            </div>
+
+            <div sclass="header-right">
+                <div sclass="user-avatar">👤</div>
+                <div sclass="header-user-info">
+                    <div sclass="header-welcome">Welcome,</div>
+                    <label sclass="header-username" value="Admin User"/>
+                </div>
+                <button id="btnLogout"
+                        label="Logout"
+                        iconSclass="z-icon-sign-out"
+                        sclass="btn-logout"/>
+            </div>
+        </div>
+        <!-- ══ END HEADER ══════════════════════════════════ -->
+
+        <!-- Page Content -->
+        <div sclass="page-wrapper">
+
+            <div sclass="top-bar">
+                <label sclass="page-title" value="Verify Accounts"/>
+                <button id="btnPending"
+                        label="Pending"
+                        iconSclass="z-icon-clock-o"
+                        sclass="btn-pending"/>
+            </div>
+
+            <div id="cardPanel" sclass="card">
+
+                <label sclass="card-title" value="Account Details"/>
+
+                <hlayout width="100%">
+                    <vlayout hflex="1">
+                        <label sclass="detail-label" value="Full Name"/>
+                        <label id="lblName" sclass="detail-value"/>
+                    </vlayout>
+                    <vlayout hflex="1">
+                        <label sclass="detail-label" value="Date of Birth"/>
+                        <label id="lblDob" sclass="detail-value"/>
+                    </vlayout>
+                </hlayout>
+
+                <hlayout width="100%">
+                    <vlayout hflex="1">
+                        <label sclass="detail-label" value="Phone"/>
+                        <label id="lblPhone" sclass="detail-value"/>
+                    </vlayout>
+                    <vlayout hflex="1">
+                        <label sclass="detail-label" value="Email"/>
+                        <label id="lblEmail" sclass="detail-value"/>
+                    </vlayout>
+                </hlayout>
+
+                <vlayout>
+                    <label sclass="detail-label" value="Address"/>
+                    <label id="lblAddress" sclass="detail-value"/>
+                </vlayout>
+
+                <div sclass="divider"/>
+
+                <hlayout spacing="10px">
+                    <button id="btnApprove"
+                            label="Approve"
+                            iconSclass="z-icon-check-circle"
+                            sclass="btn-approve"/>
+                    <button id="btnDecline"
+                            label="Decline"
+                            iconSclass="z-icon-times-circle"
+                            sclass="btn-decline"/>
+                </hlayout>
+            </div>
+
+            <div id="noPendingPanel" sclass="card" visible="false">
+                <label sclass="no-pending" value="No pending accounts to verify."/>
+            </div>
+
+        </div>
+    </div>
+</zk>

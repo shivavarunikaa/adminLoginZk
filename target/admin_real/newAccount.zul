@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?page title="Create Account"?>
+<zk>
+
+    <?link rel="stylesheet" type="text/css" href="css/style.css"?>
+
+    <div apply="com.demo.Controller.CreateAccountController">
+
+        <!-- ══ SHARED HEADER ══════════════════════════════ -->
+        <div sclass="header">
+
+            <div sclass="header-brand">🏦 Banking Admin</div>
+
+            <div sclass="header-nav">
+                <button id="btnNavDashboard"
+                        label="Dashboard"
+                        sclass="nav-link"/>
+                <button id="btnNavCreate"
+                        label="Create Account"
+                        sclass="nav-link nav-active"/>
+                <button id="btnNavVerify"
+                        label="Verify Accounts"
+                        sclass="nav-link"/>
+                <button id="btnNavView"
+                        label="Account List"
+                        sclass="nav-link"/>
+            </div>
+
+            <div sclass="header-right">
+                <div sclass="user-avatar">👤</div>
+                <div sclass="header-user-info">
+                    <div sclass="header-welcome">Welcome,</div>
+                    <label sclass="header-username" value="Admin User"/>
+                </div>
+                <button id="btnLogout"
+                        label="Logout"
+                        iconSclass="z-icon-sign-out"
+                        sclass="btn-logout"/>
+            </div>
+        </div>
+        <!-- ══ END HEADER ══════════════════════════════════ -->
+
+        <!-- Page Content -->
+        <div sclass="form-box">
+
+            <div sclass="form-title">Create New Account</div>
+
+            <label id="errorLabel"
+                   sclass="error-msg"
+                   value=""
+                   visible="false"/>
+
+            <label sclass="form-label" value="Full Name"/>
+            <textbox id="txtName"
+                     sclass="form-input"
+                     placeholder="Enter full name"
+                     width="100%"/>
+
+            <label sclass="form-label" value="Date of Birth (DD/MM/YYYY)"/>
+            <datebox id="txtDob"
+                     sclass="form-input"
+                     format="dd/MM/yyyy"
+                     width="100%"/>
+
+            <label sclass="form-label" value="Gender"/>
+            <radiogroup id="genderGroup" sclass="form-input">
+                <radio id="rdMale"   label="Male"/>
+                <radio id="rdFemale" label="Female"/>
+                <radio id="rdOther"  label="Other"/>
+            </radiogroup>
+
+            <label sclass="form-label" value="Address"/>
+            <textbox id="txtAddress"
+                     sclass="form-input"
+                     placeholder="Enter address"
+                     multiline="true"
+                     rows="3"
+                     width="100%"/>
+
+            <label sclass="form-label" value="Phone Number"/>
+            <textbox id="txtPhone"
+                     sclass="form-input"
+                     placeholder="Enter phone number"
+                     width="100%"/>
+
+            <label sclass="form-label" value="Email Address"/>
+            <textbox id="txtEmail"
+                     sclass="form-input"
+                     placeholder="Enter email address"
+                     width="100%"/>
+
+            <hlayout spacing="10px" style="margin-top:16px;">
+                <button id="btnHome"
+                        label="Home"
+                        iconSclass="z-icon-home"
+                        sclass="btn-home"/>
+                <button id="btnSave"
+                        label="Save"
+                        iconSclass="z-icon-save"
+                        sclass="btn-save"/>
+                <button id="btnVerify"
+                        label="Save and Verify"
+                        iconSclass="z-icon-check"
+                        sclass="btn-verify"/>
+            </hlayout>
+
+        </div>
+    </div>
+</zk>

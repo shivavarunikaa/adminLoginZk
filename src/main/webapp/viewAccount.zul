@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?page title="Account List"?>
+<zk>
+
+    <?link rel="stylesheet" type="text/css" href="css/style.css"?>
+
+    <div apply="com.demo.Controller.ViewAccountController">
+
+        <!-- ══ SHARED HEADER ══════════════════════════════ -->
+        <div sclass="header">
+
+            <div sclass="header-brand">🏦 Banking Admin</div>
+
+            <div sclass="header-nav">
+                <button id="btnNavDashboard"
+                        label="Dashboard"
+                        sclass="nav-link"/>
+                <button id="btnNavCreate"
+                        label="Create Account"
+                        sclass="nav-link"/>
+                <button id="btnNavVerify"
+                        label="Verify Accounts"
+                        sclass="nav-link"/>
+                <button id="btnNavView"
+                        label="Account List"
+                        sclass="nav-link nav-active"/>
+            </div>
+
+            <div sclass="header-right">
+                <div sclass="user-avatar">👤</div>
+                <div sclass="header-user-info">
+                    <div sclass="header-welcome">Welcome,</div>
+                    <label sclass="header-username" value="Admin User"/>
+                </div>
+                <button id="btnLogout"
+                        label="Logout"
+                        iconSclass="z-icon-sign-out"
+                        sclass="btn-logout"/>
+            </div>
+        </div>
+        <!-- ══ END HEADER ══════════════════════════════════ -->
+
+        <!-- Page Content -->
+        <div sclass="page-wrapper">
+
+            <div sclass="top-bar">
+                <label sclass="page-title" value="Account List"/>
+            </div>
+
+            <!-- Search + Filter + Sort -->
+            <div sclass="search-bar">
+                <textbox id="txtSearch"
+                         placeholder="Search by name, phone, email..."
+                         sclass="search-input"
+                         instant="true"
+                         width="300px"/>
+
+                <label value="Filter:" sclass="sort-label"/>
+                <listbox id="filterStatus" mold="select" width="150px">
+                    <listitem label="All"      value="ALL"/>
+                    <listitem label="Pending"  value="PENDING"/>
+                    <listitem label="Active"   value="ACTIVE"/>
+                    <listitem label="Inactive" value="INACTIVE"/>
+                </listbox>
+
+                <label value="Sort by:" sclass="sort-label"/>
+                <listbox id="sortBy" mold="select" width="160px">
+                    <listitem label="Name (A-Z)"    value="name_asc"/>
+                    <listitem label="Name (Z-A)"    value="name_desc"/>
+                    <listitem label="Status"        value="status"/>
+                    <listitem label="Date of Birth" value="dob"/>
+                </listbox>
+            </div>
+
+            <!-- Single Table -->
+            <div sclass="section-card">
+                <grid id="accountGrid" sclass="account-grid" width="100%">
+                    <columns>
+                        <column label="Name"    width="160px"/>
+                        <column label="DOB"     width="120px"/>
+                        <column label="Phone"   width="140px"/>
+                        <column label="Email"   width="220px"/>
+                        <column label="Address" width="180px"/>
+                        <column label="Status"  width="120px"/>
+                        <column label="Action"  width="130px"/>
+                    </columns>
+                    <rows id="accountRows"/>
+                </grid>
+
+                <div id="noDataMsg" visible="false">
+                    <label sclass="empty-msg" value="No accounts found."/>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</zk>

@@ -1,0 +1,57 @@
+<?page title="Dashboard" contentType="text/html;charset=UTF-8"?>
+
+<zk xmlns:n="native">
+
+    <window apply="com.demo.Controller.DashboardController"
+            width="100%" border="none"
+            style="padding:30px;">
+
+        <n:style>
+        <![CDATA[
+            .card { background:#fff; padding:20px; margin-bottom:20px; border-radius:10px; }
+            .btn { padding:8px 15px; margin:5px; }
+        ]]>
+        </n:style>
+
+        <div>
+
+            <!-- 👤 Admin + Balance -->
+            <div class="card">
+                <label value="Admin: "/>
+                <label id="lblUserName"/>
+
+                <separator/>
+
+                <label value="Balance: "/>
+                <label id="lblBalance"/>
+            </div>
+
+            <!-- 💰 Transaction -->
+            <div class="card">
+                <textbox id="txAmountBox" placeholder="Enter amount"/>
+                <textbox id="txDescBox" placeholder="Description"/>
+
+                <button id="btnDeposit" label="Deposit" class="btn"/>
+                <button id="btnWithdraw" label="Withdraw" class="btn"/>
+            </div>
+
+            <!-- 📊 History -->
+            <div class="card">
+                <grid id="txGrid">
+                    <columns>
+                        <column label="Date"/>
+                        <column label="Description"/>
+                        <column label="Type"/>
+                        <column label="Amount"/>
+                        <column label="Balance"/>
+                    </columns>
+                    <rows/>
+                </grid>
+            </div>
+
+            <!-- 🚪 Logout -->
+            <button id="btnLogout" label="Logout"/>
+
+        </div>
+    </window>
+</zk>
